@@ -1,0 +1,4 @@
+# what main.ts writes for a local run
+out/
+# local screenshot captures and scratch scripts
+shots-work/
